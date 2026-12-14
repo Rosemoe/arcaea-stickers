@@ -183,17 +183,20 @@ function App() {
         }
         ctx.restore();
       } else {
+        const preset = characters[character].defaultText;
+        const offsets = text === preset.text ? preset.lineOffsets : undefined;
         for (let pass = 0; pass < 2; pass++) {
           for (let i = 0, k = 0; i < lines.length; i++) {
+            const { x = 0, y = 0 } = offsets?.[i] ?? {};
             if (pass === 0) {
               ctx.strokeStyle = "white";
               ctx.lineWidth = 15;
-              ctx.strokeText(lines[i], 0, k);
+              ctx.strokeText(lines[i], x, k + y);
             } else {
               ctx.strokeStyle = characters[character].strokeColor;
               ctx.lineWidth = 5;
-              ctx.strokeText(lines[i], 0, k);
-              ctx.fillText(lines[i], 0, k);
+              ctx.strokeText(lines[i], x, k + y);
+              ctx.fillText(lines[i], x, k + y);
             }
             k += ((spaceSize - 50) / 50 + 1) * fontSize;
           }

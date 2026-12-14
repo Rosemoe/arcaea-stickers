@@ -25,10 +25,10 @@
         "strokeColor": "#0b8eb7",
         "defaultText": {
             "text": "HEH!",
-            "x": 108,
-            "y": 68,
-            "r": -3,
-            "s": 42
+            "x": 98,
+            "y": 75,
+            "r": -5,
+            "s": 40
         }
     },
     {
@@ -40,11 +40,11 @@
         "fillColor": "#ffe7b5",
         "strokeColor": "#ef7d04",
         "defaultText": {
-            "text": "HEH!",
-            "x": 148,
-            "y": 58,
+            "text": "HELLO!",
+            "x": 149,
+            "y": 93,
             "r": -2,
-            "s": 42
+            "s": 43
         }
     },
     {
@@ -56,11 +56,18 @@
         "fillColor": "#f58194",
         "strokeColor": "#c61632",
         "defaultText": {
-            "text": "something",
-            "x": 148,
-            "y": 58,
-            "r": -2,
-            "s": 42
+            "text": "WELL\nPLAYED",
+            "x": 135,
+            "y": 46,
+            "r": 2,
+            "s": 34,
+            "lineOffsets": [
+                null,
+                {
+                    "x": 49,
+                    "y": 6
+                }
+            ]
         }
     },
     {
@@ -72,11 +79,11 @@
         "fillColor": "#ffd5d5",
         "strokeColor": "#f04f87",
         "defaultText": {
-            "text": "something",
-            "x": 148,
-            "y": 58,
-            "r": -2,
-            "s": 42
+            "text": "NICE!",
+            "x": 196,
+            "y": 68,
+            "r": 4,
+            "s": 40
         }
     },
     {
@@ -91,8 +98,8 @@
             "text": "BRB",
             "x": 98,
             "y": 66,
-            "r": -4,
-            "s": 43
+            "r": -5,
+            "s": 44
         }
     },
     {
@@ -104,11 +111,11 @@
         "fillColor": "#c09edd",
         "strokeColor": "#7743a3",
         "defaultText": {
-            "text": "something",
-            "x": 148,
-            "y": 58,
-            "r": -2,
-            "s": 42
+            "text": "HMPH!",
+            "x": 119,
+            "y": 72,
+            "r": -3.4,
+            "s": 35
         }
     },
     {
@@ -136,11 +143,11 @@
         "fillColor": "#f9c2cb",
         "strokeColor": "#f62f51",
         "defaultText": {
-            "text": "something",
-            "x": 148,
-            "y": 58,
-            "r": -2,
-            "s": 42
+            "text": "SHOCK!",
+            "x": 146,
+            "y": 100,
+            "r": -1,
+            "s": 40
         }
     },
     {
@@ -152,11 +159,11 @@
         "fillColor": "#c3d5ff",
         "strokeColor": "#657ae7",
         "defaultText": {
-            "text": "something",
-            "x": 148,
-            "y": 58,
-            "r": -2,
-            "s": 42
+            "text": "...GOOD",
+            "x": 134,
+            "y": 63,
+            "r": -1.4,
+            "s": 36
         }
     },
     {
@@ -168,10 +175,10 @@
         "fillColor": "#80e8d5",
         "strokeColor": "#329f8c",
         "defaultText": {
-            "text": "something",
-            "x": 148,
-            "y": 58,
-            "r": -2,
+            "text": "LAST\nONE",
+            "x": 99,
+            "y": 66,
+            "r": -4,
             "s": 42
         }
     },
@@ -185,10 +192,10 @@
         "strokeColor": "#c81c38",
         "defaultText": {
             "text": "OK!",
-            "x": 148,
-            "y": 65,
-            "r": -1.5,
-            "s": 42
+            "x": 138,
+            "y": 78,
+            "r": -1.4,
+            "s": 48
         }
     },
     {
