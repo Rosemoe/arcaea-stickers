@@ -21,8 +21,8 @@
   "scripts": {
     "start": "react-scripts start",
     "build": "react-scripts build",
-    "postbuild": "bun scripts/prerender.js && bun scripts/generate-sitemap.js",
-    "prerender": "bun scripts/prerender.js",
+    "postbuild": "bun run prerender && bun run sitemap",
+    "prerender": "puppeteer browsers install chrome-headless-shell && bun scripts/prerender.js",
     "sitemap": "bun scripts/generate-sitemap.js",
     "test": "react-scripts test",
     "eject": "react-scripts eject"

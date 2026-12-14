@@ -50,7 +50,7 @@ function stopServer(server) {
 
 async function renderTo(html, port) {
   const browser = await puppeteer.launch({
-    headless: true,
+    headless: "shell",
     args: [
       "--no-sandbox",
       "--disable-setuid-sandbox",
