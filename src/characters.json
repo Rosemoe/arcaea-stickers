@@ -357,5 +357,188 @@
             "r": -2,
             "s": 42
         }
+    },
+    {
+        "id": "23",
+        "name": "Alice",
+        "character": "alice",
+        "image": "/img/full/alice.webp",
+        "thumb": "/img/thumbs/alice.webp",
+        "fillColor": "#8FBECE",
+        "strokeColor": "#3D4A5A",
+        "defaultText": {
+            "text": "HMHM,\nHEH",
+            "x": 119,
+            "y": 63,
+            "r": -2.6,
+            "s": 36,
+            "lineOffsets": [
+                null,
+                {
+                    "x": 46,
+                    "y": 150
+                }
+            ]
+        }
+    },
+    {
+        "id": "24",
+        "name": "Amane",
+        "character": "amane",
+        "image": "/img/full/amane.webp",
+        "thumb": "/img/thumbs/amane.webp",
+        "fillColor": "#CFF0EF",
+        "strokeColor": "#5A73A3",
+        "defaultText": {
+            "text": "NICE, NICE",
+            "x": 148,
+            "y": 231,
+            "r": 0,
+            "s": 36
+        }
+    },
+    {
+        "id": "25",
+        "name": "Eto & Luna",
+        "character": "etoluna",
+        "image": "/img/full/etoluna.webp",
+        "thumb": "/img/thumbs/etoluna.webp",
+        "fillColor": "#EA9FA2",
+        "strokeColor": "#AF5554",
+        "defaultText": {
+            "text": "HUG!",
+            "x": 142,
+            "y": 49,
+            "r": 0,
+            "s": 32
+        }
+    },
+    {
+        "id": "26",
+        "name": "Hikari 03",
+        "character": "hikari",
+        "image": "/img/full/hikari3.webp",
+        "thumb": "/img/thumbs/hikari3.webp",
+        "fillColor": "#DFA59B",
+        "strokeColor": "#B16256",
+        "defaultText": {
+            "text": "WOW~",
+            "x": 151,
+            "y": 235,
+            "r": 0.6,
+            "s": 41
+        }
+    },
+    {
+        "id": "27",
+        "name": "Kanae 02",
+        "character": "kanae",
+        "image": "/img/full/kanae2.webp",
+        "thumb": "/img/thumbs/kanae2.webp",
+        "fillColor": "#F0BC62",
+        "strokeColor": "#9C4920",
+        "defaultText": {
+            "text": "SORRY!",
+            "x": 148,
+            "y": 242,
+            "r": 0,
+            "s": 40
+        }
+    },
+    {
+        "id": "28",
+        "name": "Kou 02",
+        "character": "kou",
+        "image": "/img/full/kou2.webp",
+        "thumb": "/img/thumbs/kou2.webp",
+        "fillColor": "#99C287",
+        "strokeColor": "#5C834F",
+        "defaultText": {
+            "text": "HMPH",
+            "x": 145,
+            "y": 53,
+            "r": 0,
+            "s": 39
+        }
+    },
+    {
+        "id": "29",
+        "name": "Lethe 02",
+        "character": "lethe",
+        "image": "/img/full/lethe2.webp",
+        "thumb": "/img/thumbs/lethe2.webp",
+        "fillColor": "#EAD171",
+        "strokeColor": "#986D44",
+        "defaultText": {
+            "text": "IT'S OK",
+            "x": 172,
+            "y": 87,
+            "r": 3,
+            "s": 40
+        }
+    },
+    {
+        "id": "30",
+        "name": "Nami 02",
+        "character": "nami",
+        "image": "/img/full/nami2.webp",
+        "thumb": "/img/thumbs/nami2.webp",
+        "fillColor": "#C95565",
+        "strokeColor": "#631C27",
+        "defaultText": {
+            "text": "1 MORE!",
+            "x": 199,
+            "y": 215,
+            "r": -4.4,
+            "s": 30
+        }
+    },
+    {
+        "id": "31",
+        "name": "Saya 02",
+        "character": "saya",
+        "image": "/img/full/saya2.webp",
+        "thumb": "/img/thumbs/saya2.webp",
+        "fillColor": "#F9EBF2",
+        "strokeColor": "#66444F",
+        "defaultText": {
+            "text": "THANKS",
+            "x": 185,
+            "y": 239,
+            "r": 0,
+            "s": 33
+        }
+    },
+    {
+        "id": "32",
+        "name": "Shirabe 02",
+        "character": "shirabe",
+        "image": "/img/full/shirabe2.webp",
+        "thumb": "/img/thumbs/shirabe2.webp",
+        "fillColor": "#E18E86",
+        "strokeColor": "#8B3D3C",
+        "defaultText": {
+            "text": "LET'S DO IT!",
+            "x": 149,
+            "y": 69,
+            "r": 0.8,
+            "s": 33
+        }
+    },
+    {
+        "id": "33",
+        "name": "Tairitsu 04",
+        "character": "tairitsu",
+        "image": "/img/full/tairitsu4.webp",
+        "thumb": "/img/thumbs/tairitsu4.webp",
+        "fillColor": "#9ED6DE",
+        "strokeColor": "#5D7CB0",
+        "defaultText": {
+            "text": "...",
+            "x": 221,
+            "y": 134,
+            "r": 0,
+            "s": 36
+        }
     }
 ]
